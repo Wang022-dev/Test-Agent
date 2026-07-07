@@ -1,0 +1,14 @@
+{
+  "request_id": "REQ-COUPON-20260707",
+  "requirement_title": "优惠券新人领取与取消回退优化",
+  "product": "Coupon Center",
+  "domain": "Marketing",
+  "release_version": "v1.3",
+  "owner": "qa-team",
+  "tags": ["coupon", "regression", "order-cancel"],
+  "documents": {
+    "requirement": "requirement.md",
+    "history": "history.md",
+    "defects": "defects.md"
+  }
+}

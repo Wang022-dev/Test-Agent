@@ -1,0 +1,32 @@
+{
+  "quality_gates": {
+    "test_points_min_score": 85,
+    "test_cases_min_score": 90,
+    "max_auto_revision_rounds": 1,
+    "block_on_high_severity": true
+  },
+  "exports": {
+    "markdown": true,
+    "csv": true,
+    "sqlite": true,
+    "xlsx": true
+  },
+  "runtime": {
+    "node_path": "C:\\Users\\xiaoyue\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "node_modules_path": "C:\\Users\\xiaoyue\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\node_modules",
+    "xlsx_builder_enabled": true
+  },
+  "llm": {
+    "enabled": true,
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-pro",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "timeout_seconds": 60,
+    "thinking_enabled": true,
+    "reasoning_effort": "high"
+  },
+  "storage": {
+    "audit_db_path": "outputs/agent_runs.db"
+  }
+}
